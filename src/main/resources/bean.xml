@@ -25,4 +25,22 @@
     <bean id="scopeP" class="com.vibo.Scope" scope="prototype"/>
 
 
+    <!-- Autowiring,Primary,-->
+<!--    <bean id="person" class="com.vibo.Person" autowire="byName">-->
+    <bean id="person" class="com.vibo.Person" autowire="byType">
+        <property name="age" value="23"/>
+<!--        <property name="com" ref="com1"/>-->
+<!--        if we want to use com of laptop only inside person and not allowed to acess others
+create bean inside this person bean tag like inner bean
+        <bean id="com" class="com.vibo.Laptop" lazy-init="true"/> // it is only accesed by person -->
+    </bean>
+
+   <!-- use autowire=byType if only one bean is created either laptop or desktop if both exists use primary   -->
+<!--    <bean id="com" class="com.vibo.Laptop"/>-->
+<!--    <bean id="desktop" class="com.vibo.Desktop"/>-->
+
+<!--if both bean has same nsme use primary    -->
+    <bean id="com" class="com.vibo.Laptop" lazy-init="true"/>
+    <bean id="com1" class="com.vibo.Desktop" primary="true"/>
+
 </beans>

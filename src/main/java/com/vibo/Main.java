@@ -24,5 +24,25 @@ public class Main {
         String p= p1==p2?"same":"diff";
         System.out.println("Prototype objects are "+p);
 
+
+        //Person,Desktop,Lsptop,Computer for autowiring ,lazyinit
+
+        //All beans are created except lazy init
+        Person person=context.getBean(Person.class); //getBean byType
+        person.display();// due to primary desktop object is created
+        // but laptop object is not created because of lazy-init="true"
+        //object will be create only when it is acessed because of lazy init
+        Laptop laptop=context.getBean(Laptop.class);
+
+
+/*  Output:
+        Desktop object created
+        Vimal Boopathi D
+        Employee{idNo=101, name='Boopathi', role='Java Developer', city='Chennai', state='Tamil Nadu'}
+        Singleton objects are same
+        Prototype objects are diff
+        Code using Desktop
+        Laptop object created*/
+
     }
 }
