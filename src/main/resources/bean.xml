@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans
+        https://www.springframework.org/schema/beans/spring-beans.xsd">
+    <!-- Setter Injection using property tag-->
+    <bean id="student" class="com.vibo.Student">
+        <property name="rollNo" value="1"/>
+        <property name="name" value="Vimal Boopathi D"/>
+    </bean>
+    <bean id="address" class="com.vibo.Address">
+        <property name="city" value="Chennai"/>
+        <property name="state" value="Tamil Nadu"/>
+    </bean>
+    <!-- Constructor Injection with ref -->
+    <bean id="emp" class="com.vibo.Employee">
+        <constructor-arg index="0"  value="101"/>
+        <constructor-arg index="1"  value="Boopathi"/>
+        <constructor-arg index="2"  value="Java Developer"/>
+        <constructor-arg index="3"  ref="address"/>
+    </bean>
+    <!-- using scope -->
+    <bean id="scopeS" class="com.vibo.Scope" scope="singleton"/>
+    <bean id="scopeP" class="com.vibo.Scope" scope="prototype"/>
+
+
+</beans>
