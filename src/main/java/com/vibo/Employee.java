@@ -4,7 +4,7 @@ public class Employee {
     int idNo;
     String name;
     String role;
-    Address address;
+    Address address; //set using ref
 
     public Employee(int idNo, String name, String role, Address address) {
         this.idNo = idNo;

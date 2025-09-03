@@ -2,9 +2,6 @@ package com.vibo;
 
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.support.ClassPathXmlApplicationContext;
-
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
         ApplicationContext context=new ClassPathXmlApplicationContext("bean.xml");
@@ -25,7 +22,7 @@ public class Main {
         System.out.println("Prototype objects are "+p);
 
 
-        //Person,Desktop,Lsptop,Computer for autowiring ,lazyinit
+        //Person,Desktop,Lsptop,Computer for autowiring ,lazy-init
 
         //All beans are created except lazy init
         Person person=context.getBean(Person.class); //getBean byType
