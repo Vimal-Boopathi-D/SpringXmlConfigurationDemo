@@ -1,5 +1,5 @@
 package com.vibo;
-
-public interface Computer {
+//Computer for laptop and desktop
+public interface Computer{
     void code();
 }

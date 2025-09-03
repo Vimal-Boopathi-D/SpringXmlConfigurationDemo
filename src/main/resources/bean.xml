@@ -35,7 +35,7 @@ create bean inside this person bean tag like inner bean
         <bean id="com" class="com.vibo.Laptop" lazy-init="true"/> // it is only accesed by person -->
     </bean>
 
-   <!-- use autowire=byType if only one bean is created either laptop or desktop if both exists use primary   -->
+   <!-- use autowire=byType if only one bean is created either laptop or desktop, if both exists use primary   -->
 <!--    <bean id="com" class="com.vibo.Laptop"/>-->
 <!--    <bean id="desktop" class="com.vibo.Desktop"/>-->
 

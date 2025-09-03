@@ -12,7 +12,7 @@ public class Main {
         System.out.println(student.getName());
 
         Employee emp=(Employee) context.getBean("emp");
-        System.out.println(emp.toString());
+        System.out.println(emp.display());
 
         Scope s1=(Scope) context.getBean("scopeS");
         Scope s2=(Scope) context.getBean("scopeS");
@@ -42,7 +42,7 @@ public class Main {
         Singleton objects are same
         Prototype objects are diff
         Code using Desktop
-        Laptop object created*/
+        Laptop object created */
 
     }
 }

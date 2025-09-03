@@ -13,8 +13,7 @@ public class Employee {
         this.address = address;
     }
 
-    @Override
-    public String toString() {
+    public String display() {
         return "Employee{" +
                 "idNo=" + idNo +
                 ", name='" + name + '\'' +

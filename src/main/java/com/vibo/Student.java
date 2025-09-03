@@ -3,7 +3,7 @@ package com.vibo;
 public class Student {
     private int rollNo;
     private String name;
-
+    //Getters and setters
     public int getRollNo() {
         return rollNo;
     }
